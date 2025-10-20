@@ -32,7 +32,7 @@ De forma paralela, se identificarán los registros correspondientes al ataque en
 
 ## Fase 3: Análisis Forense
 
-Se analizarán las evidencias recolectadas para determinar cómo se llevó a cabo el ataque, identificar las vulnerabilidades explotadas y desarrollar recomendaciones para mejorar la seguridad.
+Se analizarán las evidencias recolectadas para determinar cómo se llevó a cabo el ataque. Se identificarán las vulnerabilidades explotadas y se desarrollarán recomendaciones para mejorar la seguridad.
 
 ## Fase 4: Mitigación
 
